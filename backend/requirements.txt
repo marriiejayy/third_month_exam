@@ -1,0 +1,7 @@
+pydantic
+uvicorn
+fastapi
+sqlalchemy
+pymysql
+bcrypt
+dotenv
